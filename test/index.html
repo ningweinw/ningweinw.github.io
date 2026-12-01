@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>A Day with Microsoft 365 Copilot · National Science Week 2026 · Petrosains</title>
+<style>
+:root{--br:#1F3A93;--br2:#2E6FD8;--br-l:#E8EEFB;--acc:#F28C28;--ink:#1B1B1B;--mut:#5C6378;--ok:#2E7D32;--ok-l:#E8F5E9;--bg:#F4F6FC}
+/* [[BRAND_PRIMARY]] [[BRAND_SECONDARY]] — replace with Petrosains brand colours */
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+button{font-family:inherit}
+.top{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:14px;padding:12px 24px;background:var(--br);color:#fff}
+.top b{font-size:16px}.top span{font-size:13px;opacity:.85}.top .sp{flex:1}
+.top a{color:#fff;text-decoration:none;font-size:13px;font-weight:600;border:1px solid rgba(255,255,255,.5);border-radius:6px;padding:5px 12px}
+.scenes{position:fixed;top:52px;bottom:64px;left:0;right:0;overflow:hidden}
+.scn{position:absolute;inset:0;overflow:auto;padding:34px 6vw 30px;opacity:0;visibility:hidden;transform:translateX(30px);transition:opacity .5s,transform .5s,visibility .5s}
+.scn.on{opacity:1;visibility:visible;transform:none}
+.scn.prev{transform:translateX(-30px)}
+.wrap{max-width:1180px;margin:0 auto}
+.kick{font-size:14px;letter-spacing:1.5px;color:var(--br2);font-weight:700;text-transform:uppercase}
+h1{font-size:clamp(32px,4.6vw,58px);line-height:1.08;margin:10px 0 14px;color:var(--br)}
+h2{font-size:clamp(26px,3vw,38px);margin:8px 0 18px;color:var(--br)}
+.lead{font-size:clamp(17px,1.6vw,21px);color:#38425E;max-width:900px;line-height:1.5}
+.steps4{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:28px}
+.card{background:#fff;border-radius:16px;box-shadow:0 8px 26px rgba(15,35,95,.10);padding:20px 22px}
+.steps4 .card{border-top:6px solid var(--br2)}
+.steps4 .n{font-size:13px;color:var(--mut);font-weight:700}
+.steps4 h3{margin:6px 0 8px;font-size:22px;color:var(--br)}
+.steps4 p{margin:0;color:#444;line-height:1.45}
+.in{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.on .in{opacity:1;transform:none}
+.on .d1{transition-delay:.15s}.on .d2{transition-delay:.35s}.on .d3{transition-delay:.55s}.on .d4{transition-delay:.75s}.on .d5{transition-delay:.95s}
+.day{display:grid;grid-template-columns:minmax(260px,.85fr) 1.4fr;gap:26px;align-items:start;margin-top:8px}
+@media (max-width:820px){.day{grid-template-columns:1fr}}
+.clock{display:inline-flex;align-items:center;gap:8px;background:var(--br);color:#fff;border-radius:20px;padding:5px 14px;font-weight:700;font-size:15px}
+.ask{margin-top:16px;background:#fff;border-radius:16px 16px 16px 4px;padding:16px 18px;box-shadow:0 6px 18px rgba(15,35,95,.08);font-size:18px;line-height:1.45}
+.ask small{display:block;color:var(--mut);font-size:13px;margin-bottom:4px;font-weight:600}
+.ans{background:#fff;border-radius:16px;box-shadow:0 8px 26px rgba(15,35,95,.12);padding:18px 22px;font-size:15.5px;line-height:1.5;border-inline-start:6px solid var(--br2)}
+.ans .who{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--br);margin-bottom:8px}
+.cpl{width:24px;height:24px;border-radius:7px;background:conic-gradient(from 200deg,#0F6CBD,#5B2EBF,#E3008C,#FFB900,#0F6CBD);display:inline-block}
+.ans table{border-collapse:collapse;width:100%;font-size:14px;margin:6px 0}
+.ans th{background:var(--br-l);text-align:start;padding:6px 9px}.ans td{padding:6px 9px;border-bottom:1px solid #eee;vertical-align:top}
+.risk{color:#B10E1C;font-weight:700}.okk{color:var(--ok);font-weight:700}
+.ans ul{margin:6px 0;padding-inline-start:20px}
+.en{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--mut)}
+.en span.t{background:var(--br-l);color:var(--br);border-radius:14px;padding:4px 11px;font-weight:600}
+.bars{display:flex;flex-direction:column;gap:6px;margin:8px 0}
+.bar{display:grid;grid-template-columns:86px 1fr 64px;gap:8px;align-items:center;font-size:13.5px}
+.bar i{display:block;height:14px;border-radius:4px;background:#107C41;transform-origin:left center}
+.on .bar i{animation:grw 1.2s ease}
+@keyframes grw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.neg{margin-top:8px;background:#FDE7E9;border-inline-start:4px solid #B10E1C;border-radius:6px;padding:8px 11px;font-size:14px}
+.note{font-size:12px;color:#8a5a00;background:#FFF4CE;border-radius:6px;padding:2px 8px;display:inline-block;margin-top:8px}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:22px}
+.val{background:#fff;border-radius:14px;padding:16px;box-shadow:0 6px 18px rgba(15,35,95,.08);text-align:center}
+.val b{display:block;font-size:30px;color:var(--br)}.val span{color:var(--mut);font-size:14px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.cta a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:17px;border-radius:12px;padding:14px 22px;border:2px solid var(--br);color:var(--br);background:#fff}
+.cta a.pri{background:var(--br);color:#fff}
+.cta a:hover{filter:brightness(1.06)}
+.nav{position:fixed;left:0;right:0;bottom:0;height:64px;display:flex;align-items:center;gap:14px;padding:0 24px;background:#fff;border-top:1px solid #e3e6ef}
+.nav button{border:1px solid var(--br);background:#fff;color:var(--br);border-radius:8px;padding:8px 16px;font-weight:700;cursor:pointer;font-size:14px}
+.nav button.pri{background:var(--br);color:#fff}
+.nav button:disabled{opacity:.35;cursor:default}
+.dots{flex:1;display:flex;justify-content:center;gap:7px}
+.dots i{width:10px;height:10px;border-radius:50%;background:#C5CFEA;display:block;cursor:pointer}
+.dots i.on{background:var(--br);width:28px;border-radius:6px}
+.hint{font-size:12.5px;color:var(--mut)}
+@media print{.top,.nav{display:none}.scenes{position:static}.scn{position:static;opacity:1;visibility:visible;transform:none;page-break-after:always}.in{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="top"><b>A Day with Microsoft 365 Copilot</b><span>Petrosains · MS-4021 · Session 1</span><div class="sp"></div><a href="lab.html#learn">Learner guide</a><a href="lab.html">Lab walkthrough</a></div>
+<div class="scenes" id="scenes">
+
+<section class="scn" data-name="Overview"><div class="wrap">
+<div class="kick in">Petrosains · Microsoft 365 Copilot Enablement · Session 1 of 3</div>
+<h1 class="in d1">A Day with Microsoft 365 Copilot</h1>
+<p class="lead in d2">National Science Week 2026 — Petrosains’ flagship public campaign — is a fortnight away. There’s a status brief, media coverage, a press release and a social plan to coordinate. Follow one day on the comms team to see how everyday Copilot, the Researcher agent and the Analyst agent get it all on track.</p>
+<div class="steps4">
+<div class="card in d2"><div class="n">STEP 1</div><h3>Prompt</h3><p>Goal · Context · Source · Expectations — say what you want, for whom, from what, and how.</p></div>
+<div class="card in d3"><div class="n">STEP 2</div><h3>Chat</h3><p>Know, summarise, draft and act — all in one Copilot conversation that builds on itself.</p></div>
+<div class="card in d4"><div class="n">STEP 3</div><h3>Research</h3><p>Researcher combines the web and your work content into a sourced briefing.</p></div>
+<div class="card in d5"><div class="n">STEP 4</div><h3>Analyse</h3><p>Analyst turns campaign data into trends, a chart and a recommendation.</p></div>
+</div></div></section>
+
+<section class="scn" data-name="08:45 Status"><div class="wrap"><div class="day">
+<div><span class="clock in">🕘 08:45</span><div class="ask in d1"><small>Comms team member asks</small>“Summarise the status of National Science Week 2026 from /National Science Week 2026 – Project Brief. Group it by workstream, and list the open risks and the decisions that need to be made this week, with owners.”</div></div>
+<div class="ans in d2"><div class="who"><span class="cpl"></span>Copilot</div>
+<table><tr><th>Workstream</th><th>Status</th></tr><tr><td>Media &amp; PR</td><td class="okk">On track</td></tr><tr><td>Event logistics</td><td class="risk">At risk — family-weekend slots 85% booked</td></tr><tr><td>Social &amp; content</td><td class="okk">On track</td></tr><tr><td>Partnerships &amp; sponsors</td><td class="risk">At risk — university logo approval outstanding</td></tr><tr><td>Exhibits &amp; programmes</td><td class="okk">On track</td></tr></table>
+<b>4 decisions this week</b>, each with an owner: evening sessions on 22–23 Aug · AV budget · spokesperson quote · creator shortlist.
+<div class="en"><span>Enabled by:</span><span class="t">Copilot Chat</span><span class="t">“/” file reference</span><span class="t">Project Brief</span></div></div>
+</div></div></section>
+
+<section class="scn" data-name="10:00 Press release"><div class="wrap"><div class="day">
+<div><span class="clock in">🕙 10:00</span><div class="ask in d1"><small>Same chat, next ask</small>“Draft a 200-word press release announcing National Science Week 2026, based on the brief above…” <br>then: “Make it more concise, add a compelling headline, and finish with a clear call to action for families to attend.”</div></div>
+<div class="ans in d2"><div class="who"><span class="cpl"></span>Copilot</div>
+<b>Science All Around Us: Petrosains Opens Its Doors for National Science Week 2026</b>
+<p style="margin:6px 0">From 15 to 23 August, Petrosains at Suria KLCC turns into a playground for curious minds — with the new space exhibit <i>Journey to the Stars</i>, live science shows and hands-on robotics workshops.</p>
+<p style="margin:6px 0">“[Placeholder quote from our Director]”</p>
+<p style="margin:6px 0"><b>Bring the whole family — book your slot today.</b></p>
+<span class="note">Example output — wording will differ</span>
+<div class="en"><span>Enabled by:</span><span class="t">Draft</span><span class="t">Iterate, don’t restart</span></div></div>
+</div></div></section>
+
+<section class="scn" data-name="11:30 Social plan"><div class="wrap"><div class="day">
+<div><span class="clock in">🕦 11:30</span><div class="ask in d1"><small>Chaining earlier work</small>“Turn the press release above into a 5-post social media content calendar for launch week… Present it as a table.”</div></div>
+<div class="ans in d2"><div class="who"><span class="cpl"></span>Copilot</div>
+<table><tr><th>Platform</th><th>Date</th><th>Caption</th></tr>
+<tr><td>Instagram</td><td>13 Aug</td><td>Countdown is on! Journey to the Stars lands this Saturday.</td></tr>
+<tr><td>TikTok</td><td>15 Aug</td><td>Doors open today! Watch us make a cloud in 10 seconds.</td></tr>
+<tr><td>Facebook</td><td>16 Aug</td><td>Planning a family day out? Everything you need for Science Week.</td></tr>
+<tr><td>LinkedIn</td><td>18 Aug</td><td>Thank you to our partners for bringing science to young minds.</td></tr>
+<tr><td>Instagram</td><td>19 Aug</td><td>Family weekend 22–23 Aug — slots are going fast.</td></tr></table>
+<span class="note">Example output — wording will differ</span>
+<div class="en"><span>Enabled by:</span><span class="t">Repurpose</span><span class="t">Keep the conversation</span></div></div>
+</div></div></section>
+
+<section class="scn" data-name="13:30 Meeting"><div class="wrap"><div class="day">
+<div><span class="clock in">🕜 13:30</span><div class="ask in d1"><small>From words to action</small>“Schedule a meeting with /[a colleague] to discuss the status of National Science Week 2026. Include a summary of the current project status in the meeting invitation.”</div></div>
+<div class="ans in d2"><div class="who"><span class="cpl"></span>Copilot</div>
+<b>National Science Week 2026 — status check</b>
+<ul><li><b>Attendee:</b> your colleague</li><li><b>Suggested time:</b> a slot when you’re both free</li><li><b>Invite body:</b> 3 of 5 workstreams on track; logistics and partnerships at risk; 4 decisions this week</li></ul>
+✅ Copilot drafts it — <b>you review and send</b>.
+<div class="en"><span>Enabled by:</span><span class="t">Act</span><span class="t">“/” person reference</span></div></div>
+</div></div></section>
+
+<section class="scn" data-name="14:30 Researcher"><div class="wrap"><div class="day">
+<div><span class="clock in">🕝 14:30</span><div class="ask in d1"><small>Researcher agent</small>“Research current best practices for promoting a major public event through media relations and social media… Summarise the top 5 tactics, each with a real example and a source, and suggest how we could apply them to the National Science Week 2026 PR and social campaign.”</div></div>
+<div class="ans in d2"><div class="who"><span class="cpl"></span>Researcher</div>
+Asks a clarifying question first (family audiences? last three years?), then reasons across the web and your work files.
+<ul><li>A one-page briefing: <b>top 5 tactics</b>, each with a real example and a cited source</li><li>How to apply them to the National Science Week 2026 PR and social campaign</li><li>Follow-up: five bullet points for a leadership email</li></ul>
+<span class="note">Sources and examples come live from Researcher in your session</span>
+<div class="en"><span>Enabled by:</span><span class="t">Researcher</span><span class="t">Web + work content</span><span class="t">Citations</span></div></div>
+</div></div></section>
+
+<section class="scn" data-name="16:00 Analyst"><div class="wrap"><div class="day">
+<div><span class="clock in">🕓 16:00</span><div class="ask in d1"><small>Analyst agent · Campaign Data workbook</small>“…tell me which platforms and post formats drove the most engagement, whether particular days performed better, and create a chart of engagement by platform…” <br>then: “Now use the Media Coverage sheet…”</div></div>
+<div class="ans in d2"><div class="who"><span class="cpl"></span>Analyst</div>
+<b>Engagement by platform</b>
+<div class="bars"><div class="bar"><span>TikTok</span><i style="width:100%"></i><b>22,600</b></div><div class="bar"><span>Instagram</span><i style="width:42%"></i><b>9,510</b></div><div class="bar"><span>YouTube</span><i style="width:10%"></i><b>2,320</b></div><div class="bar"><span>Facebook</span><i style="width:7%"></i><b>1,660</b></div><div class="bar"><span>LinkedIn</span><i style="width:3%"></i><b>570</b></div></div>
+<ul><li>Video and Reels = <b>93%</b> of engagement; weekends ≈ <b>3×</b> weekdays (3,700 vs 1,205 per post)</li><li>Media: <b>1,335,000</b> total reach · 73% positive · top outlet KL Today TV (470,000)</li></ul>
+<div class="neg">⚠ One negative story to respond to: “Families queue for hours as science festival slots sell out” (Kuala Lumpur Daily, 150,000 reach)</div>
+<div class="en"><span>Enabled by:</span><span class="t">Analyst</span><span class="t">Runs code, shows its working</span></div></div>
+</div></div></section>
+
+<section class="scn" data-name="Value"><div class="wrap">
+<div class="kick in">What one day added up to</div>
+<h2 class="in d1">From brief to plan — before the end of the day</h2>
+<div class="vals">
+<div class="val in d1"><b>1</b><span>status summary with risks &amp; owners</span></div>
+<div class="val in d2"><b>2</b><span>prompts to a polished press release</span></div>
+<div class="val in d2"><b>5</b><span>social posts planned for launch week</span></div>
+<div class="val in d3"><b>1</b><span>meeting invite, ready to send</span></div>
+<div class="val in d3"><b>5</b><span>sourced tactics from Researcher</span></div>
+<div class="val in d4"><b>3×</b><span>weekend uplift found by Analyst</span></div>
+</div>
+<p class="lead in d5" style="margin-top:24px">Know · Summarise · Draft · Act — then go deeper with Researcher and Analyst. Every output is yours to review: check facts, names and numbers before you use them.</p>
+</div></section>
+
+<section class="scn" data-name="Start the lab"><div class="wrap">
+<div class="kick in">Your turn</div>
+<h1 class="in d1">Try it yourself in Session 1</h1>
+<p class="lead in d2">Watch each step in the walkthrough, follow along in the learner guide, and download the two sample files before you start.</p>
+<div class="cta in d3">
+<a class="pri" href="lab.html">▶ Open the lab walkthrough</a>
+<a href="lab.html#learn">📋 Learner step-by-step guide</a>
+<a href="lab.html#files">⬇ Download lab files</a>
+</div>
+<p class="hint in d4" style="margin-top:22px">All names, figures and coverage in this story are fictional sample content created for the lab.</p>
+</div></section>
+
+</div>
+<div class="nav"><button type="button" id="bk">◀ Back</button><div class="dots" id="dots"></div><span class="hint" id="lbl"></span><button type="button" class="pri" id="nx">Next ▶</button></div>
+<script>
+(function(){
+"use strict";
+var sc=Array.prototype.slice.call(document.querySelectorAll(".scn")), cur=0, dots=document.getElementById("dots");
+sc.forEach(function(s,i){ var d=document.createElement("i"); d.title=s.getAttribute("data-name"); d.addEventListener("click",function(){ go(i); }); dots.appendChild(d); });
+function go(n){ n=Math.max(0,Math.min(sc.length-1,n)); sc.forEach(function(s,i){ s.classList.toggle("on",i===n); s.classList.toggle("prev",i<n); });
+Array.prototype.forEach.call(dots.children,function(d,i){ d.classList.toggle("on",i===n); });
+cur=n; document.getElementById("bk").disabled=n===0; document.getElementById("nx").disabled=n===sc.length-1; document.getElementById("lbl").textContent=(n+1)+" / "+sc.length+" · "+sc[n].getAttribute("data-name");
+sc[n].scrollTop=0; if(location.hash!=="#"+(n+1)) history.replaceState(null,"","#"+(n+1)); }
+document.getElementById("bk").addEventListener("click",function(){ go(cur-1); });
+document.getElementById("nx").addEventListener("click",function(){ go(cur+1); });
+document.addEventListener("keydown",function(e){ if(e.key==="ArrowRight"||e.key===" "||e.key==="PageDown"){ e.preventDefault(); go(cur+1); } else if(e.key==="ArrowLeft"||e.key==="PageUp"){ e.preventDefault(); go(cur-1); } else if(e.key==="Home"){ go(0); } else if(e.key==="End"){ go(sc.length-1); } });
+var h=parseInt((location.hash||"").slice(1),10); go(isNaN(h)?0:h-1);
+})();
+</script>
+</body>
+</html>
